@@ -5,3 +5,5 @@
 .duo>*,.experience>*,.faq>*{min-width:0}#stars{grid-template-columns:repeat(10,minmax(0,1fr))}@media(max-width:360px){#stars{font-size:20px}.demohead{gap:8px}#count{text-align:right}}
 
 .device img,.planet{height:auto}.viewer img{width:auto}
+.language-bar{background:var(--sky);color:#efe3dc}.language-bar nav{display:flex;justify-content:flex-end;align-items:center;gap:18px;padding-block:2px}.language-bar a{font-size:13px;padding:6px 0}.language-bar [aria-current]{text-decoration:underline;text-underline-offset:4px}
+html:not([lang=en]) .intro,html:not([lang=en]) .block>div{min-width:0}html:not([lang=en]) h1{font-size:clamp(58px,6.5vw,94px);overflow-wrap:break-word}

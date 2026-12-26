@@ -15,20 +15,22 @@ function renderStars() {
 }
 renderStars();
 const log = document.querySelector('#log');
+const count = document.querySelector('#count');
+const partialCount = count.textContent;
+const addLabel = log.textContent;
 log.addEventListener('click', () => {
   complete = !complete;
-  document.querySelector('#count').textContent = complete ? '30 / 30 pages · Complete' : '20 / 30 pages';
-  log.textContent = complete ? 'Undo check-in ↶' : 'Log 10 pages ＋';
+  count.textContent = complete ? log.dataset.complete : partialCount;
+  log.textContent = complete ? log.dataset.undo : addLabel;
   renderStars();
 });
-const images = {galaxy:'My Galaxy showing three orbiting habit planets', month:'A calendar month of check-ins for three habits', widget:'A Reading habit widget on the iPhone Home Screen'};
 const views = document.querySelectorAll('[data-view]');
 for (const button of views) button.addEventListener('click', () => {
   const key = button.dataset.view;
   for (const choice of views) choice.setAttribute('aria-pressed', String(choice === button));
   const image = document.querySelector('#view');
-  image.src = 'assets/' + key + '.webp';
-  image.alt = images[key];
+  image.src = new URL(key + '.webp', image.src).href;
+  image.alt = button.dataset.alt;
   document.querySelector('#caption').textContent = button.querySelector('strong').textContent;
 });
 const dialog = document.querySelector('dialog');
