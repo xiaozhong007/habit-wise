@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiaozhong007.github.io/habit-wise/sitemap.xml
