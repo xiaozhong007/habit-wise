@@ -198,3 +198,30 @@ body {background:var(--base);color:var(--type)}
 .film-credit a { color: inherit; text-decoration: underline; text-underline-offset: .18em; padding: 0; }
 dialog .film-credit { padding: .6rem .85rem; color: #e5eee9; background: #14231e; text-align: center; }
 .site-footer .film-credit { margin-top: .65rem; color: var(--sub); }
+
+.spring-site { --base:#281b22; --accent:#f0cf8a; --raised:#40282d; --on-accent:#392027; --panel:#351f25; --edge:#805950; --type:#fff4dc; --sub:#e4c5b4; --peach:#f1ca82; background:#281b22; color:var(--type); }
+
+.spring-site .hero h1, .spring-site h2 { line-height:1.22; letter-spacing:.015em; text-wrap:balance; }
+.spring-site .first-star,.spring-site .site-footer,.spring-site .language-bar { background:#392129; }
+.spring-site .language-bar nav,.spring-site .foot-languages { flex-wrap:wrap; }
+
+.spring-site .landing-sky {
+  background: linear-gradient(180deg,#2b111bbb,transparent 18%), linear-gradient(90deg,#2a1421cb,#35141f55 53%,#49162122), url("assets/spring-festival/lantern-market.jpg") center / cover;
+}
+.spring-site .facts, .spring-site .guide-band { background: #382127; }
+.spring-site .demo, .spring-site .postcards article, .spring-site .choices button { background: #40282d; border-color: #77524a; }
+.spring-site .choices button[aria-pressed="true"] { border-color: #efcd85; background: #582c32; }
+.spring-site .first-star { background: linear-gradient(90deg,#371823d9,#371823b0),url("assets/spring-festival/lantern-market.jpg") center / cover; }
+@media (max-width:660px) {
+  .spring-site .landing-sky {
+    background: linear-gradient(180deg,#39182166,#39182155 40%,transparent 64%),url("assets/spring-festival/lantern-market.jpg") right bottom / auto 54% no-repeat,linear-gradient(#4c1d29,#731f2b);
+  }
+}
+
+.spring-site #stars .just-lit { color: var(--accent); }
+@media (prefers-reduced-motion:no-preference) {
+  .spring-site #stars .just-lit { animation: lantern-ignition .65s ease-out; }
+}
+@keyframes lantern-ignition {
+  45% { transform:scale(1.12); text-shadow:0 0 .4em #ffca63; }
+}

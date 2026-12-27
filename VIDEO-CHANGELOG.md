@@ -1,5 +1,16 @@
 # Habit Wise website video changelog
 
+## 2026-12-27 · Chinese homepage · 《最后十页》
+
+The Simplified Chinese homepage now selects the [approved 30-second Spring Festival film](assets/films/habit-wise-last-ten-pages-zh.mp4). Its Chinese captions are burned in. The player label, play button and production credit identify the new film. The previous Chinese player used V3 with a translated subtitle track. The English, Polish and Czech players continue to use V3.
+
+- Source export: `Release/SpringFestival/宣传片/Habit-Wise-元夜灯市-最后十页.mp4`
+- MP4 SHA-256: `c5bb6709e2fd37086591e96e9a890a2dab05bdcf9b992a7f1a527684cd280be5`
+
+## 2026-12-27 · Chinese Spring Festival promo approved
+
+The 30-second film with Simplified Chinese captions 《最后十页》 was approved as a local promotional master. The confirmation record, final export and shot list are in `Release/SpringFestival/宣传片/三版分镜.md` at the project root. This entry records creative approval only.
+
 ## 2026-12-27 · Production credit
 
 Added a localized CooSurge production credit beneath the player and in the Elsewhere footer column on all three homepages. The column was subsequently renamed “Video credits” (PL: “Realizacja filmu”, CS: “Tvorba videa”). Video file and checksum are unchanged.

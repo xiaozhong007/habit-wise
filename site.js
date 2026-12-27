@@ -8,6 +8,7 @@ function renderStars() {
     const today = index === totalDays - 1;
     const missed = missedDays.has(index);
     star.className = today ? 'today' : missed ? 'empty' : '';
+    star.classList.toggle('just-lit', today && complete);
     star.textContent = today && !complete ? '◔' : missed ? '·' : '★';
     return star;
   });
@@ -29,7 +30,7 @@ for (const button of views) button.addEventListener('click', () => {
   const key = button.dataset.view;
   for (const choice of views) choice.setAttribute('aria-pressed', String(choice === button));
   const image = document.querySelector('#view');
-  image.src = new URL(key + '.webp', image.src).href;
+  image.src = button.dataset.src || new URL(key + '.webp', image.src).href;
   image.alt = button.dataset.alt;
   document.querySelector('#caption').textContent = button.querySelector('strong').textContent;
 });
