@@ -2,7 +2,7 @@
 
 ## 2026-12-27 · Production credit
 
-Added a localized CooSurge production credit beneath the player and at the bottom of all three homepages. Video file and checksum are unchanged.
+Added a localized CooSurge production credit beneath the player and in the Elsewhere footer column on all three homepages. Video file and checksum are unchanged.
 
 ## 2026-12-27 · V3 · Your Galaxy
 
