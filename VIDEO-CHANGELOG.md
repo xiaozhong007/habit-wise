@@ -2,7 +2,7 @@
 
 ## 2026-12-27 · Production credit
 
-Added a localized CooSurge production credit beneath the player and in the Elsewhere footer column on all three homepages. Video file and checksum are unchanged.
+Added a localized CooSurge production credit beneath the player and in the Elsewhere footer column on all three homepages. The column was subsequently renamed “Video credits” (PL: “Realizacja filmu”, CS: “Tvorba videa”). Video file and checksum are unchanged.
 
 ## 2026-12-27 · V3 · Your Galaxy
 
