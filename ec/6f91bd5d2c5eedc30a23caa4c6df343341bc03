@@ -1,0 +1,43 @@
+VIDEO-CHANGELOG.md
+  s_22cad4aa6ebe9b::t_239d9d57262eab 3-6
+cs/index.html
+  s_22cad4aa6ebe9b::t_93f2340ff00a6c 17-18
+cs/privacy.html
+  s_22cad4aa6ebe9b::t_e01799272e81de 2
+cs/support.html
+  s_22cad4aa6ebe9b::t_53dc74a1975ad1 2
+index.html
+  s_22cad4aa6ebe9b::t_5e40fbe72ddc9f 17-18
+pl/index.html
+  s_22cad4aa6ebe9b::t_21125ee5d98377 17-18
+pl/privacy.html
+  s_22cad4aa6ebe9b::t_07bc90a45fb8a5 2
+pl/support.html
+  s_22cad4aa6ebe9b::t_42f735fc8e9e94 2
+privacy.html
+  s_22cad4aa6ebe9b::t_a344af1657dfa6 2
+support.html
+  s_22cad4aa6ebe9b::t_7b4175ecd7baa1 2
+zh-cn/index.html
+  s_22cad4aa6ebe9b::t_723a4f879679c9 17-18
+zh-cn/privacy.html
+  s_22cad4aa6ebe9b::t_e5ad6c9ddd4298 2
+zh-cn/support.html
+  s_22cad4aa6ebe9b::t_07f27fe51912c6 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "ec6f91bd5d2c5eedc30a23caa4c6df343341bc03",
+  "prompts": {},
+  "sessions": {
+    "s_22cad4aa6ebe9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abd4-55f8-7be2-9b0b-28f32aedb257",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
