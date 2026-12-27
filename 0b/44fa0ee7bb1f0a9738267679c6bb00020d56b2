@@ -1,0 +1,37 @@
+cs/index.html
+  s_22cad4aa6ebe9b::t_b75b3f61d982b1 3,5-7,9-12,14,16-18
+cs/privacy.html
+  s_22cad4aa6ebe9b::t_9b4413cc1741fb 2
+cs/support.html
+  s_22cad4aa6ebe9b::t_d25d2b2fe85a70 2
+index.html
+  s_22cad4aa6ebe9b::t_23365ff5e8e5db 3,5-7,9-12,14,16-18
+pl/index.html
+  s_22cad4aa6ebe9b::t_8e7b387d8770cf 3,5-7,9-12,14,16-18
+pl/privacy.html
+  s_22cad4aa6ebe9b::t_6cc1babe491109 2
+pl/support.html
+  s_22cad4aa6ebe9b::t_86bb74197fcd0c 2
+privacy.html
+  s_22cad4aa6ebe9b::t_dd78b8e4f23925 2
+style.css
+  s_22cad4aa6ebe9b::t_0303533ee19d76 1,14,18,43-195
+support.html
+  s_22cad4aa6ebe9b::t_79df42a9d1ccd1 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "0b44fa0ee7bb1f0a9738267679c6bb00020d56b2",
+  "prompts": {},
+  "sessions": {
+    "s_22cad4aa6ebe9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abd4-55f8-7be2-9b0b-28f32aedb257",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
