@@ -1,0 +1,25 @@
+VIDEO-CHANGELOG.md
+  s_22cad4aa6ebe9b::t_63f6769516d255 1-10
+cs/index.html
+  s_22cad4aa6ebe9b::t_63d535d80200cf 18
+index.html
+  s_22cad4aa6ebe9b::t_cd6340c9c6360d 18
+pl/index.html
+  s_22cad4aa6ebe9b::t_215f2e09400fc7 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "0502e6fd6e1c32b3b041cdf468a84e6534e492d8",
+  "prompts": {},
+  "sessions": {
+    "s_22cad4aa6ebe9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abd4-55f8-7be2-9b0b-28f32aedb257",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
