@@ -1,5 +1,9 @@
 # Habit Wise website video changelog
 
+## 2026-12-27 · Localized promo credits
+
+All four languages now credit CooSurge for assisting with promo production beneath the player and in the site footer, including support and privacy pages.
+
 ## 2026-12-27 · Chinese homepage · 《最后十页》
 
 The Simplified Chinese homepage now selects the [approved 30-second Spring Festival film](assets/films/habit-wise-last-ten-pages-zh.mp4). Its Chinese captions are burned in. The player label, play button and production credit identify the new film. The previous Chinese player used V3 with a translated subtitle track. The English, Polish and Czech players continue to use V3.
