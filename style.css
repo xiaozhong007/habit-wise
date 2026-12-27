@@ -193,3 +193,8 @@ body {background:var(--base);color:var(--type)}
   :root .satellite.left {left:21%}
   :root .satellite.right {right:21%}
 }
+
+.film-credit { margin: 0; font-size: .875rem; line-height: 1.5; }
+.film-credit a { color: inherit; text-decoration: underline; text-underline-offset: .18em; padding: 0; }
+dialog .film-credit { padding: .6rem .85rem; color: #e5eee9; background: #14231e; text-align: center; }
+.site-footer .film-credit { margin-top: .65rem; color: var(--sub); }
