@@ -1,0 +1,25 @@
+cs/index.html
+  s_22cad4aa6ebe9b::t_74194deed4c48a 17-18
+index.html
+  s_22cad4aa6ebe9b::t_c3ee35dea2640e 17-18
+pl/index.html
+  s_22cad4aa6ebe9b::t_6424ede2a0e3a8 17-18
+style.css
+  s_22cad4aa6ebe9b::t_a6597eec758a51 196-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "9449902a6055da6c0aed4f2ad7d78ff6e7bfaf6a",
+  "prompts": {},
+  "sessions": {
+    "s_22cad4aa6ebe9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abd4-55f8-7be2-9b0b-28f32aedb257",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
