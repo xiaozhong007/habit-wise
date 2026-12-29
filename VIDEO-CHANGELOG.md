@@ -1,5 +1,12 @@
 # Habit Wise website video changelog
 
+## 2026-12-29 · V8 · English Christmas promo
+
+The English, Polish and Czech homepages now play [V8](assets/films/habit-wise-v8.mp4), replacing V3. The Simplified Chinese homepage continues to feature 《最后十页》. V8 is a 15-second portrait film with English on-screen captions, H.264 video (720 × 1280) and AAC audio.
+
+- Source export: `HabitWise-main-V8.mp4`
+- MP4 SHA-256: `d95ecfa84096263dc16082ae2dd12b6b7e473665d78cd40b6a66d03f0448ba00`
+
 ## 2026-12-27 · Localized promo credits
 
 All four languages now credit CooSurge for assisting with promo production beneath the player and in the site footer, including support and privacy pages.
